@@ -1,1 +1,1 @@
-Welcome to the consume-more-stuff wiki!
+Welcome to the 2¢ wiki!
